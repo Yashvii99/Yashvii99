@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Yashvi 👋
+
+Final-year **Computer Engineering** student at Gujarat Technological University (GTU). I enjoy building practical projects.
+
+### 🛠️ Tech Stack
+- **Languages:** Python, C, HTML/CSS
+- **Frameworks & Tools:** VS Code, Anaconda Prompt, Tesseract OCR
 
 <!--
 **Yashvii99/Yashvii99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
